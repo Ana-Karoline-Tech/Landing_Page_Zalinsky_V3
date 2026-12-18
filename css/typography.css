@@ -1,0 +1,86 @@
+.landing-page .zk-eyebrow {
+  display: inline-block;
+  margin: 0 0 16px;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--g);
+}
+
+.landing-page .zk-light .zk-eyebrow {
+  display: inline-block;
+  padding: 6px 14px;
+  background: var(--k);
+  border-radius: var(--rs);
+  color: var(--g);
+}
+
+.landing-page .zk-h1 {
+  margin: 0 0 24px;
+  font-size: clamp(42px, 6vw, 84px);
+  font-weight: 900;
+  line-height: 1.02;
+  letter-spacing: -0.03em;
+  color: inherit;
+}
+
+.landing-page .zk-h2 {
+  margin: 0 0 16px;
+  font-size: clamp(32px, 4.4vw, 56px);
+  font-weight: 900;
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  color: inherit;
+}
+
+.landing-page .zk-h3 {
+  margin: 0 0 10px;
+  font-size: 24px;
+  font-weight: 900;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  color: inherit;
+}
+
+.landing-page .zk-hl {
+  color: var(--g);
+}
+
+.landing-page .zk-light .zk-hl {
+  background: var(--g);
+  color: var(--k);
+  padding: 0 0.12em;
+  border-radius: 8px 2px 8px 2px;
+}
+
+.landing-page .zk-lead {
+  margin: 0 0 40px;
+  font-size: clamp(18px, 1.7vw, 22px);
+  color: var(--t2);
+  max-width: 600px;
+}
+
+.landing-page .zk-light .zk-lead {
+  color: var(--tk);
+}
+
+.landing-page .zk-text {
+  margin: 0;
+  font-size: 17px;
+  color: var(--t2);
+}
+
+.landing-page .zk-light .zk-text {
+  color: var(--tk);
+}
+
+.landing-page .zk-head {
+  max-width: 720px;
+  margin: 0 auto 72px;
+  text-align: center;
+}
+
+.landing-page .zk-head .zk-lead {
+  margin: 0 auto;
+}
