@@ -1,0 +1,27 @@
+.landing-page .zk-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 32px;
+  position: relative;
+}
+
+.landing-page .zk-section {
+  position: relative;
+  padding: 120px 0;
+}
+
+.landing-page .zk-dark {
+  background: var(--k);
+  color: var(--t);
+}
+
+.landing-page .zk-deep {
+  background: radial-gradient(900px 420px at 85% 0%, rgba(84, 255, 0, 0.14), transparent 65%), var(--k2);
+  color: var(--t);
+}
+
+.landing-page .zk-light {
+  background: var(--paper);
+  color: var(--k);
+}
